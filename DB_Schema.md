@@ -1,8 +1,9 @@
 
 quotation
-- id int
+- id int pk
 - quotation text
-- author_id int
+- author_id int fk: author.id
 
 author
-- id
+- id int pk
+- name text
